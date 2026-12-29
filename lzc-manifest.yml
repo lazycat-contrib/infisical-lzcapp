@@ -7,8 +7,8 @@ application:
       fix_websocket_header: true
 services:
   backend:
-    # upstream: docker.io/infisical/infisical:v0.167.31
-    image: docker.1ms.run/infisical/infisical:v0.167.31
+    # upstream: docker.io/infisical/infisical:v0.167.32
+    image: docker.1ms.run/infisical/infisical:v0.167.32
     depends_on:
       - db
       - redis
